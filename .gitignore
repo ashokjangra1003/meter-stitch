@@ -1,0 +1,8 @@
+/meter-stitch
+/meter-stitch.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/
